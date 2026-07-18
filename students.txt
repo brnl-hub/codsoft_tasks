@@ -1,0 +1,120 @@
+233010007010,Bornil Saikia,Computer Science,1,A+,bornil.saikia010@gmail.com,9876500001
+233010007011,Rahul Sharma,Information Technology,2,B+,rahul.sharma011@gmail.com,9876500002
+233010007012,Priya Das,Mechanical,3,C,priya.das012@gmail.com,9876500003
+233010007013,John Doe,Civil,4,A,john.doe013@gmail.com,9876500004
+233010007014,Alice Smith,Electrical,5,B,alice.smith014@gmail.com,9876500005
+233010007015,David Roy,Electronics,6,A+,david.roy015@gmail.com,9876500006
+233010007016,Sophia Das,Computer Science,7,B+,sophia.das016@gmail.com,9876500007
+233010007017,Neha Sharma,Information Technology,8,C,neha.sharma017@gmail.com,9876500008
+233010007018,Amit Kumar,Mechanical,1,A,amit.kumar018@gmail.com,9876500009
+233010007019,Riya Das,Civil,2,B,riya.das019@gmail.com,9876500010
+233010007020,Anjali Gupta,Electrical,3,A+,anjali.gupta020@gmail.com,9876500011
+233010007021,Karan Patel,Electronics,4,B+,karan.patel021@gmail.com,9876500012
+233010007022,Sneha Roy,Computer Science,5,C,sneha.roy022@gmail.com,9876500013
+233010007023,Rohit Das,Information Technology,6,A,rohit.das023@gmail.com,9876500014
+233010007024,Deepak Das,Mechanical,7,B,deepak.das024@gmail.com,9876500015
+233010007025,Vikram Singh,Civil,8,A+,vikram.singh025@gmail.com,9876500016
+233010007026,Arjun Singh,Electrical,1,B+,arjun.singh026@gmail.com,9876500017
+233010007027,Ritu Sharma,Electronics,2,C,ritu.sharma027@gmail.com,9876500018
+233010007028,Chanakya Deka,Computer Science,3,A,chanakya.deka028@gmail.com,9876500019
+233010007029,Dipjyoti Borah,Information Technology,4,B,dipjyoti.borah029@gmail.com,9876500020
+233010007030,Gayatri Sonowal,Mechanical,5,A+,gayatri.sonowal030@gmail.com,9876500021
+233010007031,Prasoon Das,Civil,6,B+,prasoon.das031@gmail.com,9876500022
+233010007032,Prince Ullah,Electrical,7,C,prince.ullah032@gmail.com,9876500023
+233010007033,Satabdi Saikia,Electronics,8,A,satabdi.saikia033@gmail.com,9876500024
+233010007034,Saumik Mallik,Computer Science,1,B,saumik.mallik034@gmail.com,9876500025
+233010007035,Sneha Borah,Information Technology,2,A+,sneha.borah035@gmail.com,9876500026
+233010007036,Tonmay Rava,Mechanical,3,B+,tonmay.rava036@gmail.com,9876500027
+233010007037,Upasana Gogoi,Civil,4,C,upasana.gogoi037@gmail.com,9876500028
+233010007038,Vivek Shah,Electrical,5,A,vivek.shah038@gmail.com,9876500029
+233010007039,Ankita Das,Electronics,6,B,ankita.das039@gmail.com,9876500030
+233010007040,Abhishek Singh,Computer Science,7,A+,abhishek.singh040@gmail.com,9876500031
+233010007041,Pallabi Bora,Information Technology,8,B+,pallabi.bora041@gmail.com,9876500032
+233010007042,Nabajyoti Das,Mechanical,1,C,nabajyoti.das042@gmail.com,9876500033
+233010007043,Monalisa Devi,Civil,2,A,monalisa.devi043@gmail.com,9876500034
+233010007044,Rakesh Kumar,Electrical,3,B,rakesh.kumar044@gmail.com,9876500035
+233010007045,Sanjay Das,Electronics,4,A+,sanjay.das045@gmail.com,9876500036
+233010007046,Puja Sharma,Computer Science,5,B+,puja.sharma046@gmail.com,9876500037
+233010007047,Bikram Das,Information Technology,6,C,bikram.das047@gmail.com,9876500038
+233010007048,Ananya Roy,Mechanical,7,A,ananya.roy048@gmail.com,9876500039
+233010007049,Aditya Das,Civil,8,B,aditya.das049@gmail.com,9876500040
+233010007050,Bandita Sarmah,Electrical,1,A+,bandita.sarmah050@gmail.com,9876500041
+233010007051,Chirasmita Saikia,Electronics,2,B+,chirasmita.saikia051@gmail.com,9876500042
+233010007052,Deeya Das,Computer Science,3,C,deeya.das052@gmail.com,9876500043
+233010007053,Disha Handique,Information Technology,4,A,disha.handique053@gmail.com,9876500044
+233010007054,Himanku Gogoi,Mechanical,5,B,himanku.gogoi054@gmail.com,9876500045
+233010007055,Mrinmoy Borah,Civil,6,A+,mrinmoy.borah055@gmail.com,9876500046
+233010007056,Natali Baruah,Electrical,7,B+,natali.baruah056@gmail.com,9876500047
+233010007057,Parbin Khatoon,Electronics,8,C,parbin.khatoon057@gmail.com,9876500048
+233010007058,Samir Rai,Computer Science,1,A,samir.rai058@gmail.com,9876500049
+233010007059,Shristi Chowdhury,Information Technology,2,B,shristi.chowdhury059@gmail.com,9876500050
+233010007060,Bornil Saikia,Mechanical,3,A+,bornil.saikia060@gmail.com,9876500051
+233010007061,Rahul Sharma,Civil,4,B+,rahul.sharma061@gmail.com,9876500052
+233010007062,Priya Das,Electrical,5,C,priya.das062@gmail.com,9876500053
+233010007063,John Doe,Electronics,6,A,john.doe063@gmail.com,9876500054
+233010007064,Alice Smith,Computer Science,7,B,alice.smith064@gmail.com,9876500055
+233010007065,David Roy,Information Technology,8,A+,david.roy065@gmail.com,9876500056
+233010007066,Sophia Das,Mechanical,1,B+,sophia.das066@gmail.com,9876500057
+233010007067,Neha Sharma,Civil,2,C,neha.sharma067@gmail.com,9876500058
+233010007068,Amit Kumar,Electrical,3,A,amit.kumar068@gmail.com,9876500059
+233010007069,Riya Das,Electronics,4,B,riya.das069@gmail.com,9876500060
+233010007070,Anjali Gupta,Computer Science,5,A+,anjali.gupta070@gmail.com,9876500061
+233010007071,Karan Patel,Information Technology,6,B+,karan.patel071@gmail.com,9876500062
+233010007072,Sneha Roy,Mechanical,7,C,sneha.roy072@gmail.com,9876500063
+233010007073,Rohit Das,Civil,8,A,rohit.das073@gmail.com,9876500064
+233010007074,Deepak Das,Electrical,1,B,deepak.das074@gmail.com,9876500065
+233010007075,Vikram Singh,Electronics,2,A+,vikram.singh075@gmail.com,9876500066
+233010007076,Arjun Singh,Computer Science,3,B+,arjun.singh076@gmail.com,9876500067
+233010007077,Ritu Sharma,Information Technology,4,C,ritu.sharma077@gmail.com,9876500068
+233010007078,Chanakya Deka,Mechanical,5,A,chanakya.deka078@gmail.com,9876500069
+233010007079,Dipjyoti Borah,Civil,6,B,dipjyoti.borah079@gmail.com,9876500070
+233010007080,Gayatri Sonowal,Electrical,7,A+,gayatri.sonowal080@gmail.com,9876500071
+233010007081,Prasoon Das,Electronics,8,B+,prasoon.das081@gmail.com,9876500072
+233010007082,Prince Ullah,Computer Science,1,C,prince.ullah082@gmail.com,9876500073
+233010007083,Satabdi Saikia,Information Technology,2,A,satabdi.saikia083@gmail.com,9876500074
+233010007084,Saumik Mallik,Mechanical,3,B,saumik.mallik084@gmail.com,9876500075
+233010007085,Sneha Borah,Civil,4,A+,sneha.borah085@gmail.com,9876500076
+233010007086,Tonmay Rava,Electrical,5,B+,tonmay.rava086@gmail.com,9876500077
+233010007087,Upasana Gogoi,Electronics,6,C,upasana.gogoi087@gmail.com,9876500078
+233010007088,Vivek Shah,Computer Science,7,A,vivek.shah088@gmail.com,9876500079
+233010007089,Ankita Das,Information Technology,8,B,ankita.das089@gmail.com,9876500080
+233010007090,Abhishek Singh,Mechanical,1,A+,abhishek.singh090@gmail.com,9876500081
+233010007091,Pallabi Bora,Civil,2,B+,pallabi.bora091@gmail.com,9876500082
+233010007092,Nabajyoti Das,Electrical,3,C,nabajyoti.das092@gmail.com,9876500083
+233010007093,Monalisa Devi,Electronics,4,A,monalisa.devi093@gmail.com,9876500084
+233010007094,Rakesh Kumar,Computer Science,5,B,rakesh.kumar094@gmail.com,9876500085
+233010007095,Sanjay Das,Information Technology,6,A+,sanjay.das095@gmail.com,9876500086
+233010007096,Puja Sharma,Mechanical,7,B+,puja.sharma096@gmail.com,9876500087
+233010007097,Bikram Das,Civil,8,C,bikram.das097@gmail.com,9876500088
+233010007098,Ananya Roy,Electrical,1,A,ananya.roy098@gmail.com,9876500089
+233010007099,Aditya Das,Electronics,2,B,aditya.das099@gmail.com,9876500090
+233010007100,Bandita Sarmah,Computer Science,3,A+,bandita.sarmah100@gmail.com,9876500091
+233010007101,Chirasmita Saikia,Information Technology,4,B+,chirasmita.saikia101@gmail.com,9876500092
+233010007102,Deeya Das,Mechanical,5,C,deeya.das102@gmail.com,9876500093
+233010007103,Disha Handique,Civil,6,A,disha.handique103@gmail.com,9876500094
+233010007104,Himanku Gogoi,Electrical,7,B,himanku.gogoi104@gmail.com,9876500095
+233010007105,Mrinmoy Borah,Electronics,8,A+,mrinmoy.borah105@gmail.com,9876500096
+233010007106,Natali Baruah,Computer Science,1,B+,natali.baruah106@gmail.com,9876500097
+233010007107,Parbin Khatoon,Information Technology,2,C,parbin.khatoon107@gmail.com,9876500098
+233010007108,Samir Rai,Mechanical,3,A,samir.rai108@gmail.com,9876500099
+233010007109,Shristi Chowdhury,Civil,4,B,shristi.chowdhury109@gmail.com,9876500100
+233010007110,Bornil Saikia,Electrical,5,A+,bornil.saikia110@gmail.com,9876500101
+233010007111,Rahul Sharma,Electronics,6,B+,rahul.sharma111@gmail.com,9876500102
+233010007112,Priya Das,Computer Science,7,C,priya.das112@gmail.com,9876500103
+233010007113,John Doe,Information Technology,8,A,john.doe113@gmail.com,9876500104
+233010007114,Alice Smith,Mechanical,1,B,alice.smith114@gmail.com,9876500105
+233010007115,David Roy,Civil,2,A+,david.roy115@gmail.com,9876500106
+233010007116,Sophia Das,Electrical,3,B+,sophia.das116@gmail.com,9876500107
+233010007117,Neha Sharma,Electronics,4,C,neha.sharma117@gmail.com,9876500108
+233010007118,Amit Kumar,Computer Science,5,A,amit.kumar118@gmail.com,9876500109
+233010007119,Riya Das,Information Technology,6,B,riya.das119@gmail.com,9876500110
+233010007120,Anjali Gupta,Mechanical,7,A+,anjali.gupta120@gmail.com,9876500111
+233010007121,Karan Patel,Civil,8,B+,karan.patel121@gmail.com,9876500112
+233010007122,Sneha Roy,Electrical,1,C,sneha.roy122@gmail.com,9876500113
+233010007123,Rohit Das,Electronics,2,A,rohit.das123@gmail.com,9876500114
+233010007124,Deepak Das,Computer Science,3,B,deepak.das124@gmail.com,9876500115
+233010007125,Vikram Singh,Information Technology,4,A+,vikram.singh125@gmail.com,9876500116
+233010007126,Arjun Singh,Mechanical,5,B+,arjun.singh126@gmail.com,9876500117
+233010007127,Ritu Sharma,Civil,6,C,ritu.sharma127@gmail.com,9876500118
+233010007128,Chanakya Deka,Electrical,7,A,chanakya.deka128@gmail.com,9876500119
+233010007129,Dipjyoti Borah,Electronics,8,B,dipjyoti.borah129@gmail.com,9876500120

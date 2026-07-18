@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="application.MainController">
+
+    <!-- ================================================= -->
+    <!-- TOP HEADER -->
+    <!-- ================================================= -->
+
+    <top>
+
+        <VBox style="-fx-background-color:#1976D2;">
+
+            <padding>
+                <Insets top="18" right="20" bottom="18" left="20"/>
+            </padding>
+
+            <Label text="Student Management System"
+                   style="-fx-font-size:28;
+                          -fx-font-weight:bold;
+                          -fx-text-fill:white;"/>
+
+        </VBox>
+
+    </top>
+
+    <!-- ================================================= -->
+    <!-- LEFT PANEL -->
+    <!-- ================================================= -->
+
+    <left>
+
+        <VBox spacing="12"
+              prefWidth="260">
+
+            <padding>
+                <Insets top="15"
+                        right="15"
+                        bottom="15"
+                        left="15"/>
+            </padding>
+
+            <Label text="Roll Number"/>
+
+            <TextField fx:id="rollField"
+                       promptText="Enter Roll Number"/>
+
+            <Label text="Name"/>
+
+            <TextField fx:id="nameField"
+                       promptText="Enter Student Name"/>
+
+            <Label text="Department"/>
+
+            <ComboBox fx:id="departmentBox"
+                      prefWidth="220"/>
+
+            <Label text="Semester"/>
+
+            <ComboBox fx:id="semesterBox"
+                      prefWidth="220"/>
+
+            <Label text="Grade"/>
+
+            <TextField fx:id="gradeField"
+                       promptText="A+"/>
+
+            <Label text="Email"/>
+
+            <TextField fx:id="emailField"
+                       promptText="student@gmail.com"/>
+
+            <Label text="Phone"/>
+
+            <TextField fx:id="phoneField"
+                       promptText="9876543210"/>
+
+        </VBox>
+
+    </left>
+
+    <!-- ================================================= -->
+    <!-- CENTER PANEL -->
+    <!-- ================================================= -->
+
+    <center>
+
+        <VBox spacing="12">
+
+            <padding>
+                <Insets top="15"
+                        right="15"
+                        bottom="15"
+                        left="15"/>
+            </padding>            <!-- ========================================= -->
+            <!-- Search / Sort / Filter -->
+            <!-- ========================================= -->
+
+            <HBox spacing="10"
+                  alignment="CENTER_LEFT">
+
+                <TextField fx:id="searchField"
+                           promptText="Search by Roll Number or Name"
+                           HBox.hgrow="ALWAYS"/>
+
+                <Button text="Search"
+                        prefWidth="90"
+                        onAction="#searchStudent"/>
+
+                <ComboBox fx:id="sortBox"
+                          promptText="Sort By"
+                          prefWidth="150"/>
+
+                <Button text="Sort"
+                        prefWidth="70"
+                        onAction="#sortStudents"/>
+
+            </HBox>
+
+            <HBox spacing="10"
+                  alignment="CENTER_LEFT">
+
+                <ComboBox fx:id="filterDepartmentBox"
+                          promptText="Department"
+                          prefWidth="220"/>
+
+                <ComboBox fx:id="filterSemesterBox"
+                          promptText="Semester"
+                          prefWidth="120"/>
+
+                <Button text="Filter"
+                        prefWidth="100"
+                        onAction="#filterStudents"/>
+
+                <Button text="Display All"
+                        prefWidth="120"
+                        onAction="#displayStudents"/>
+
+            </HBox>
+
+            <!-- ========================================= -->
+            <!-- Student Table -->
+            <!-- ========================================= --><TableView fx:id="studentTable"
+           VBox.vgrow="ALWAYS">
+
+    <columns>
+
+        <TableColumn fx:id="rollColumn"
+                     text="Roll No"
+                     prefWidth="150"/>
+
+        <TableColumn fx:id="nameColumn"
+                     text="Name"
+                     prefWidth="180"/>
+
+        <TableColumn fx:id="departmentColumn"
+                     text="Department"
+                     prefWidth="170"/>
+
+        <TableColumn fx:id="semesterColumn"
+                     text="Semester"
+                     prefWidth="100"/>
+
+        <TableColumn fx:id="gradeColumn"
+                     text="Grade"
+                     prefWidth="80"/>
+
+        <TableColumn fx:id="emailColumn"
+                     text="Email"
+                     prefWidth="220"/>
+
+        <TableColumn fx:id="phoneColumn"
+                     text="Phone"
+                     prefWidth="150"/>
+
+    </columns>
+
+</TableView>
+
+<!-- ========================================= -->
+<!-- Buttons -->
+<!-- ========================================= -->            <HBox spacing="10"
+                  alignment="CENTER">
+
+                <Button text="Add Student"
+                        prefWidth="120"
+                        onAction="#addStudent"/>
+
+                <Button text="Update Student"
+                        prefWidth="120"
+                        onAction="#updateStudent"/>
+
+                <Button text="Delete Student"
+                        prefWidth="120"
+                        onAction="#deleteStudent"/>
+
+                <Button text="Save"
+                        prefWidth="90"
+                        onAction="#saveData"/>
+
+                <Button text="Clear"
+                        prefWidth="90"
+                        onAction="#clearFields"/>
+
+            </HBox>
+
+            <!-- ========================================= -->
+            <!-- Status -->
+            <!-- ========================================= -->
+
+            <Label fx:id="statusLabel"
+                   text="Ready"
+                   style="-fx-font-size:14;
+                          -fx-font-weight:bold;
+                          -fx-text-fill:green;"/>
+
+        </VBox>
+
+    </center>
+
+</BorderPane>

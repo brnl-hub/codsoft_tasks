@@ -1,0 +1,6 @@
+application\Main.class
+application\FileHandler.class
+module-info.class
+application\MainController.class
+application\Student.class
+application\StudentManagementSystem.class
